@@ -102,28 +102,28 @@ _Table 4. Displays the measured and calculated voltages and currents for circuit
 
 Here are the graphs of IB, IC, Gain, and VCE vs. VT6:
 <p align="center">
-<img width="1005" height="641" alt="image" src="https://github.com/user-attachments/assets/34d0fdc5-cc1f-4d2e-b472-f0586e4456b2" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/34d0fdc5-cc1f-4d2e-b472-f0586e4456b2" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
 </p>
 
 <p align="center">
-<img width="1038" height="645" alt="image" src="https://github.com/user-attachments/assets/d30024e0-c894-4214-86a9-416747653217" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/d30024e0-c894-4214-86a9-416747653217" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
 </p>
 
 <p align="center">
-<img width="813" height="563" alt="image" src="https://github.com/user-attachments/assets/b8bd7ed2-c4a4-4fa7-b32f-13de20be7f1a" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b8bd7ed2-c4a4-4fa7-b32f-13de20be7f1a" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
 </p>
 
 <p align="center">
-<img width="820" height="563" alt="image" src="https://github.com/user-attachments/assets/200b4b64-b749-445b-8249-e7980ae70c7b" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/200b4b64-b749-445b-8249-e7980ae70c7b" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
@@ -160,28 +160,28 @@ _Table 5. Displays the measured and calculated voltages and currents for circuit
 Here are the graphs of IB, IC, Gain, and VCE vs. VT6:
 
 <p align="center">
-<img width="810" height="531" alt="image" src="https://github.com/user-attachments/assets/98fa6ead-f3d9-4c14-9d6e-06e9074ef3c8" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/98fa6ead-f3d9-4c14-9d6e-06e9074ef3c8" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
 </p>
 
 <p align="center">
-<img width="1053" height="657" alt="image" src="https://github.com/user-attachments/assets/a8b5c140-fbcd-483c-8824-2bfe8ef882a0" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/a8b5c140-fbcd-483c-8824-2bfe8ef882a0" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
 </p>
 
 <p align="center">
-<img width="812" height="563" alt="image" src="https://github.com/user-attachments/assets/cb545db0-6e06-49a0-9e04-6c00672360ef" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/cb545db0-6e06-49a0-9e04-6c00672360ef" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
 </p>
 
 <p align="center">
-<img width="952" height="657" alt="image" src="https://github.com/user-attachments/assets/29d4d5b2-50d0-4025-b256-1fe567cd3c6a" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/29d4d5b2-50d0-4025-b256-1fe567cd3c6a" />
 <br>
   <em>
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
