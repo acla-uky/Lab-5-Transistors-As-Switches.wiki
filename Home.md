@@ -52,6 +52,10 @@ For the first circuit with the LED connected directly to the switch, the DMM was
 
 _Table 2. Displays the measured and calculated voltages and currents for circuit 1._
 
+The Voltage Across values were calculated by subtracting the values of the control points on each side of the component and the Current Through values were calculated by dividing the Voltage Across value by the measured resistance of the resistor in the circuit.
+
+Next, we built the second circuit and measured/calculated values for it. The Voltage Across and Current Through values were calculated in the same way as described above, with I<sub>R2</sub> being calculated with the voltage across R2 and the resistance of R2 and I<sub>LED1</sub> being calculated with the voltage and current across R1.
+
 **Table 3: Measurements on a circuit with an LED Connected Through a Transistor**
 |Test Point |Voltage (Switch ON) |Voltage (Switch OFF)|
 |:--- | :---: | ---: |
@@ -72,6 +76,8 @@ _Table 2. Displays the measured and calculated voltages and currents for circuit
 |R2 (Ib)	|0.004350202|	0|
 
 _Table 3. Displays the measured and calculated voltages and currents for circuit 2._
+
+Next, we built the third circuit and measured/calculated values for it. The Voltage Across and Current Through values were calculated in the same way as described above, with I<sub>R2</sub> being calculated with the voltage across R2 and the resistance of R2 and I<sub>LED1</sub> being calculated with the voltage and current across R1. The gain was calculated by dividing I<sub>c</sub> by I<sub>B</sub>.
 
 **Table 4: Controlling LED Current using a Transistor**
 |Test Point|	Voltage (Dim LED)(V)	|Voltage (Midpoint 1)(V)	|Voltage (Midpoint 2(V))	|Voltage (Bright LED)(V)|
@@ -94,7 +100,41 @@ _Table 3. Displays the measured and calculated voltages and currents for circuit
 
 _Table 4. Displays the measured and calculated voltages and currents for circuit 3._
 
+Here are the graphs of IB, IC, Gain, and VCE vs. VT6:
+<p align="center">
+<img width="1005" height="641" alt="image" src="https://github.com/user-attachments/assets/34d0fdc5-cc1f-4d2e-b472-f0586e4456b2" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
 
+<p align="center">
+<img width="1038" height="645" alt="image" src="https://github.com/user-attachments/assets/d30024e0-c894-4214-86a9-416747653217" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
+
+<p align="center">
+<img width="813" height="563" alt="image" src="https://github.com/user-attachments/assets/b8bd7ed2-c4a4-4fa7-b32f-13de20be7f1a" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
+
+<p align="center">
+<img width="820" height="563" alt="image" src="https://github.com/user-attachments/assets/200b4b64-b749-445b-8249-e7980ae70c7b" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
+
+
+
+
+
+
+Next, we built the third circuit and measured/calculated values for it. The Voltage Across and Current Through values were calculated in the same way as described above, with I<sub>R2</sub> being calculated with the voltage across R2 and the resistance of R2 and I<sub>LED1</sub> being calculated with the voltage and current across R1. The gain was calculated by dividing I<sub>c</sub> by I<sub>B</sub>.
 
 **Table 5: Controlling Motor Current and Speed using a Transistor**
 |Test Point|	Voltage (Slow Motor)(V)	|Voltage (Midpoint 1)(V)	|Voltage (Midpoint 2)(V)	|Voltage (Fast Motor)(V)|
@@ -116,6 +156,39 @@ _Table 4. Displays the measured and calculated voltages and currents for circuit
 |Gain (Ic/IB)|	13.8569425|	33.64740606|	10.73913043|	22.93052762|
 
 _Table 5. Displays the measured and calculated voltages and currents for circuit 5._
+
+Here are the graphs of IB, IC, Gain, and VCE vs. VT6:
+
+<p align="center">
+<img width="810" height="531" alt="image" src="https://github.com/user-attachments/assets/98fa6ead-f3d9-4c14-9d6e-06e9074ef3c8" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
+
+<p align="center">
+<img width="1053" height="657" alt="image" src="https://github.com/user-attachments/assets/a8b5c140-fbcd-483c-8824-2bfe8ef882a0" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
+
+<p align="center">
+<img width="812" height="563" alt="image" src="https://github.com/user-attachments/assets/cb545db0-6e06-49a0-9e04-6c00672360ef" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
+
+<p align="center">
+<img width="952" height="657" alt="image" src="https://github.com/user-attachments/assets/29d4d5b2-50d0-4025-b256-1fe567cd3c6a" />
+<br>
+  <em>
+  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+</p>
+
+
+
 
 # Discussion
 
