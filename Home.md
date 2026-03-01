@@ -129,9 +129,7 @@ Here are the graphs of IB, IC, Gain, and VCE vs. VT6:
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
 </p>
 
-
-
-
+For these graphs, we see an exponential increase in current with an increase in VT6, a linear increase in gain with an increase in VT6, and a linear decrease in VCE with an increase in gain. 
 
 
 Next, we built the third circuit and measured/calculated values for it. The Voltage Across and Current Through values were calculated in the same way as described above, with I<sub>R2</sub> being calculated with the voltage across R2 and the resistance of R2 and I<sub>LED1</sub> being calculated with the voltage and current across R1. The gain was calculated by dividing I<sub>c</sub> by I<sub>B</sub>.
@@ -187,7 +185,7 @@ Here are the graphs of IB, IC, Gain, and VCE vs. VT6:
   <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
 </p>
 
-
+For these graphs, a general bowl-shaped distribution is observed for the IB, Ic, and Gain graphs, showing a higher IB Ic and gain towards the lowest and highest ends of Vt6. The graph of VT3 vs VT6 shows an irregular pattern. 
 
 
 # Discussion
