@@ -19,7 +19,7 @@ Before any circuits were built, the values of the resistors set to be used were 
 </p>
 
 <p align="center">
-  <img width="3024" height="4032" alt="C1 LED on Close-up" src="https://github.com/user-attachments/assets/eaa178f4-7265-4684-9199-a49159f1082e" />" />
+  <img width="400" height="600" alt="C1 LED on Close-up" src="https://github.com/user-attachments/assets/eaa178f4-7265-4684-9199-a49159f1082e" />
 <br>
   <em>
   <br> Image 2. Circuit 1 </em>
@@ -36,14 +36,14 @@ The next circuit, shown in  image 3 was made off of a reference also provided in
 
 
 <p align="center">
-  <img width="3024" height="4032" alt="C2 LED off" src="https://github.com/user-attachments/assets/338a156f-e8d6-440c-adfc-fef63f0b6d35" />
+  <img width="400" height="600" alt="C2 LED off" src="https://github.com/user-attachments/assets/338a156f-e8d6-440c-adfc-fef63f0b6d35" />
 <br>
   <em>
   <br> Image 4. Circuit with the LED turned off </em>
 </p>
 
 <p align="center">
-  <img width="3024" height="4032" alt="C2 LED on" src="https://github.com/user-attachments/assets/eb142996-2af3-4919-8241-61b1b7e88e5e" />
+  <img width="400" height="600" alt="C2 LED on" src="https://github.com/user-attachments/assets/eb142996-2af3-4919-8241-61b1b7e88e5e" />
 <br>
   <em>
   <br> Image 5. Circuit with the LED turned on </em>
@@ -59,7 +59,7 @@ The next to last circuit was then built based on the reference diagram provided 
 </p>
 
 <p align="center">
-<img width="3024" height="4032" alt="C3 LED on" src="https://github.com/user-attachments/assets/e17cf8f0-6e8e-46eb-b326-c323289c4ad7" />" />
+<img width="400" height="600" alt="C3 LED on" src="https://github.com/user-attachments/assets/e17cf8f0-6e8e-46eb-b326-c323289c4ad7" />" />
 <br>
   <em>
   <br> Image 6. Circuit 3 </em>
@@ -78,7 +78,7 @@ The last circuit was made based on a reference diagram given in the image below 
 </p>
 
 <p align="center">
-<img width="3024" height="4032" alt="Circuit w motor" src="https://github.com/user-attachments/assets/9677c4a6-b67b-4fec-bdbc-cd62a6e04111" />
+<img width="400" height="600" alt="Circuit w motor" src="https://github.com/user-attachments/assets/9677c4a6-b67b-4fec-bdbc-cd62a6e04111" />
 <br>
   <em>
   <br> Image 8. Circuit 4 </em>
