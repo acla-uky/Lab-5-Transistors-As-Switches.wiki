@@ -8,13 +8,80 @@ The objective of this lab was to get hands-on experience with using diodes and b
 
 
 # Methods/Tests
+Before any circuits were built, the values of the resistors set to be used were measured and compared against their allowed tolerance. The first circuit built was made off of the reference seen below in image 1 as provided in the lab manual. The actual circuit used for this lab is also included in the next image. The voltages at each “T” point labeled in image 1 were taken with respect to ground while the LED was both on and off. By subtracting each point from the previous, voltage drops can be calculated. These values were then used to find current. 
 
 
 <p align="center">
-  <img width="404" height="550" alt="Screenshot 2026-02-16 at 2 41 25 PM" src="https://github.com/user-attachments/assets/ea1bfd33-4f61-46b6-8e61-f75048619936" />
+  <img width="286" height="655" alt="Screenshot 2026-03-01 at 9 51 20 PM" src="https://github.com/user-attachments/assets/f9f4794b-a94b-4109-abaa-2b703f7dd7a1" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Image 1. Reference circuit diagram for circuit 1 </em>
+</p>
+
+<p align="center">
+  <img width="3024" height="4032" alt="C1 LED on Close-up" src="https://github.com/user-attachments/assets/eaa178f4-7265-4684-9199-a49159f1082e" />" />
+<br>
+  <em>
+  <br> Image 2. Circuit 1 </em>
+</p>
+
+The next circuit, shown in  image 3 was made off of a reference also provided in the lab manual depicted below. As with the last circuit, voltages were taken at each point shown in the reference diagram once with the LED on and the LED off. These values were then used to find current through various resistors. 
+
+<p align="center">
+  <img width="520" height="726" alt="Screenshot 2026-03-01 at 9 59 08 PM" src="https://github.com/user-attachments/assets/6c8f4b94-12b3-47d3-8a41-5e89c8044e8b" />
+<br>
+  <em>
+  <br> Image 3. Reference diagram for circuit 2 </em>
+</p>
+
+
+<p align="center">
+  <img width="3024" height="4032" alt="C2 LED off" src="https://github.com/user-attachments/assets/338a156f-e8d6-440c-adfc-fef63f0b6d35" />
+<br>
+  <em>
+  <br> Image 4. Circuit with the LED turned off </em>
+</p>
+
+<p align="center">
+  <img width="3024" height="4032" alt="C2 LED on" src="https://github.com/user-attachments/assets/eb142996-2af3-4919-8241-61b1b7e88e5e" />
+<br>
+  <em>
+  <br> Image 5. Circuit with the LED turned on </em>
+</p>
+
+The next to last circuit was then built based on the reference diagram provided via lab manual. The circuit used for measurements can be seen after in  image 6. The LED was set to four different “levels” based on how much the potentiometer was set to: the lowest brightness, 2 midpoints, and the highest brightness. The voltages across each T point and component were taken or calculated. Then, the current through LED1 and R1 were calculated at each brightness level as well as the gain. 
+
+<p align="center">
+<img width="505" height="621" alt="Screenshot 2026-03-01 at 10 03 09 PM" src="https://github.com/user-attachments/assets/86700331-70fc-4063-8701-ba7119efa1da" />
+<br>
+  <em>
+  <br> Image 6. Circuit reference diagram for circuit 3 </em>
+</p>
+
+<p align="center">
+<img width="3024" height="4032" alt="C3 LED on" src="https://github.com/user-attachments/assets/e17cf8f0-6e8e-46eb-b326-c323289c4ad7" />" />
+<br>
+  <em>
+  <br> Image 6. Circuit 3 </em>
+</p>
+
+
+The last circuit was made based on a reference diagram given in the image below provided by the lab manual. This circuit as made in actuality is shown after the reference, and the voltages were measured across the T points, R1, and M1 based on the slowest voltage and highest voltage as well as two intermediate values. Current based on these speeds through M1 and R2 were calculated as well as the gain. These currents are what the graphs displayed in the results section are based on. 
+
+
+
+<p align="center">
+<img width="482" height="521" alt="Screenshot 2026-03-01 at 10 06 25 PM" src="https://github.com/user-attachments/assets/f03ad8fc-ed4d-44d7-9f2d-9eb44a46735b" />
+<br>
+  <em>
+  <br> Image 7. Reference diagram for circuit 4 with the motors </em>
+</p>
+
+<p align="center">
+<img width="3024" height="4032" alt="Circuit w motor" src="https://github.com/user-attachments/assets/9677c4a6-b67b-4fec-bdbc-cd62a6e04111" />
+<br>
+  <em>
+  <br> Image 8. Circuit 4 </em>
 </p>
 
 
