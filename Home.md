@@ -2,7 +2,7 @@
 # Lab 5 – Transistors As Switches
 By: Ada Lasley and Allison Lundy
 
-Submitted 
+Submitted 3-3-2026
 # Introduction
 The objective of this lab was to get hands-on experience with using diodes and bipolar junction transistors (BJT). In this lab, we built four circuits--an LED directly connected to a switch, an LED connected to a transistor and switch circuit, an LED connected to a transistor and potentiometer, and a motor connected to a transistor and potentiometer. For each circuit, we measured the voltages across the different components and calculated the currents through the components. 
 
