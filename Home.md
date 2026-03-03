@@ -8,7 +8,7 @@ The objective of this lab was to get hands-on experience with using diodes and b
 
 
 # Methods/Tests
-Before any circuits were built, the values of the resistors set to be used were measured and compared against their allowed tolerance. The first circuit built was made off of the reference seen below in image 1 as provided in the lab manual. The actual circuit used for this lab is also included in the next image. The voltages at each “T” point labeled in image 1 were taken with respect to ground while the LED was both on and off. By subtracting each point from the previous, voltage drops can be calculated. These values were then used to find current. 
+Before any circuits were built, the values of the resistors set to be used were measured and compared against their allowed tolerance. The first circuit built was made off of the reference seen below in Image 1 as provided in the lab manual. The actual circuit used for this lab is also included in the next image. The voltages at each “T” point labeled in image 1 were taken with respect to ground while the LED was both on and off. By subtracting each point from the previous, voltage drops can be calculated. These values were then used to find current. 
 
 
 <p align="center">
@@ -98,7 +98,7 @@ Before building anything, we first used the DMM to measure the resistance of eac
 
 _Table 1. Displays the resistors' stated values and their true measured values. The true values are what will be used in later calculations._
 
-We initially read the 2.2 ohm resistor as being outside of tolerance, but because the value is so small, it was actually just the inherit resistance of the DMM's wiring that made it seem so big. Once we subtracted the resistance of the wires that we measured by touching the leads together, the resistor had a resistance of 2.3 ohms and was confirmed to be within tolerance.
+We initially read the 2.2 ohm resistor as being outside of tolerance, but because the value is so small, it was actually just the inherit resistance of the DMM's wiring that made it seem out of tolerance. Once we subtracted the resistance of the wires that we measured by touching the leads together, the resistor had a resistance of 2.3 ohms and was confirmed to be within tolerance.
 
 For the first circuit with the LED connected directly to the switch, the DMM was used to record the voltages at the test points. Then, the values across each component and the current through the LED were calculated.
 
@@ -172,28 +172,28 @@ Here are the graphs of IB, IC, Gain, and VCE vs. VT6:
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/34d0fdc5-cc1f-4d2e-b472-f0586e4456b2" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Graph 1. Shows a plot of IB vs VT6. </em>
 </p>
 
 <p align="center">
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/d30024e0-c894-4214-86a9-416747653217" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Graph 2. Shows a plot of IC vs VT6. </em>
 </p>
 
 <p align="center">
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/b8bd7ed2-c4a4-4fa7-b32f-13de20be7f1a" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Graph 3. Shows a plot of gain vs VT6. </em>
 </p>
 
 <p align="center">
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/200b4b64-b749-445b-8249-e7980ae70c7b" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Graph 4. Shows a plot of VCE vs VT6. </em>
 </p>
 
 For these graphs, we see an exponential increase in current with an increase in VT6, a linear increase in gain with an increase in VT6, and a linear decrease in VCE with an increase in gain. 
@@ -228,38 +228,39 @@ Here are the graphs of IB, IC, Gain, and VCE vs. VT6:
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/98fa6ead-f3d9-4c14-9d6e-06e9074ef3c8" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Graph 5. Shows a plot of IB vs VT6. </em>
 </p>
 
 <p align="center">
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/a8b5c140-fbcd-483c-8824-2bfe8ef882a0" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Graph 6. Shows a plot of IC vs VT6. </em>
 </p>
 
 <p align="center">
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/cb545db0-6e06-49a0-9e04-6c00672360ef" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Graph 7. Shows a plot of gain vs VT6. </em>
 </p>
 
 <p align="center">
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/29d4d5b2-50d0-4025-b256-1fe567cd3c6a" />
 <br>
   <em>
-  <br> Image 10. Method of measurement of equivalent or total resistance on breadboard circuit </em>
+  <br> Graph 4. Shows a plot of VCE vs VT6.  </em>
 </p>
 
 For these graphs, a general bowl-shaped distribution is observed for the IB, Ic, and Gain graphs, showing a higher IB Ic and gain towards the lowest and highest ends of Vt6. The graph of VT3 vs VT6 shows an irregular pattern. 
 
 
 # Discussion
-In this lab, several circuits were tested to compare current and voltage behavior across LEDs and a DC motor under different operating conditions. In Circuit 1 and Circuit 2, the measured current through the LED was nearly identical, which makes sense because both circuits used a 5V supply and a 270 Ω resistor before the LED. Small differences in measured values were likely due to wire tolerances or measurement tool placement. When the transistor switch was turned on in Circuit 2, the measured VCE was low (around 0.19 V at the bright LED setting), which matches the expected saturation region behavior, where VCE at saturation is typically around 1.2 V or less. This confirms that the transistor was fully saturated during LED operation. In Circuit 4, the measured VCE of the transistor driving the motor in the fast setting was 0.419 V, which is slightly higher than the 0.187 V drop seen in the bright LED circuit. This difference is reasonable because the motor draws a much larger current (approximately 13 mA) compared to the LED circuit’s 7.8 mA, causing greater voltage drop across the transistor. Since the switch used in earlier circuits is rated for up to 200 mA and 30 V, it could theoretically support the motor directly; however, using a transistor switch remains important to handle current amplification and protect the control signal from higher current draw. Overall, the data confirms that the transistor effectively operated as a saturated switch in both LED and motor circuits, with expected variations in voltage and current due to load characteristics.
+In this lab, several circuits were tested to compare current and voltage behavior across LEDs and a DC motor under different operating conditions. In Circuit 1 and Circuit 2, the measured current through the LED was nearly identical, which makes sense because both circuits used a 5V supply and a 270 Ω resistor before the LED. Small differences in measured values were likely due to an inconsistent measurement tool placement. When the transistor switch was turned on in Circuit 2, the measured VCE was low (around 0.19 V at the bright LED setting), which matches the expected saturation region behavior, where VCE at saturation is typically around 1.2 V or less. This confirms that the transistor was fully saturated during LED operation. In Circuit 4, the measured VCE of the transistor driving the motor in the fast setting was 0.419 V, which is slightly higher than the 0.187 V drop seen in the bright LED circuit. This difference is reasonable because the motor draws a much larger current (approximately 13 mA) compared to the LED circuit’s 7.8 mA, causing greater voltage drop across the transistor. Since the switch used in earlier circuits is rated for up to 200 mA and 30 V, it could theoretically support the motor directly; however, using a transistor switch remains important to handle current amplification and protect the control signal from higher current draw. Overall, the data confirms that the transistor effectively operated as a saturated switch in both LED and motor circuits, with expected variations in voltage and current due to load characteristics.
 
 
 # Conclusion
+In conclusion, the most important thing that we learned from this lab was how to set up a transistor in a circuit. After completing this lab, we have learned how to connect the transistor into a basic circuit and how to use a potentiometer dial alongside it in order to manipulate motor speed and brightness of an LED. In making and measuring these 4 circuits, we gained more of an understanding of how transistors effect the circuit elements around them and how their behavior changes depending on the circuit elements present.
 
 
 
